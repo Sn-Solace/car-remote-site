@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Electron Services | Showroom</title>
+
+
+  <link rel="stylesheet" href="showroom.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+
+
+  <!-- NAVBAR -->
+ 
+
+  <nav>
+
+    <div class="logo">
+
+      <img src="logo.jpg" alt="Electron Services Logo">
+
+      <h2>Electron Services</h2>
+
+    </div>
+
+    <div class="nav-links">
+
+      <a href="home.html">Home</a>
+      <a href="#featured">Featured</a>
+      <a href="#api-showroom">Showroom</a>
+      <a href="#search-area">Search</a>
+
+    </div>
+
+    <a
+      href="https://wa.me/2348148890098"
+      class="nav-btn"
+    >
+      Contact Us
+    </a>
+
+  </nav>
+
+ 
+  <!-- HERO -->
+ 
+
+  <section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+      <h1>
+        Remote Key
+        <span>Showroom</span>
+      </h1>
+
+      <p>
+        Explore premium automotive smart keys, remote keys,
+        transponder systems, manual keys and intelligent
+        electronic vehicle access systems.
+      </p>
+
+    </div>
+
+  </section>
+
+ 
+  <!-- FEATURED BRANDS -->
+ 
+
+  <section class="featured-section" id="featured">
+
+    <div class="section-header">
+
+      <h2>
+        Featured Automotive Brands
+      </h2>
+
+      <p>
+        Electron Services specializes in intelligent remote key
+        systems for premium automobile brands.
+      </p>
+
+    </div>
+
+    <div class="featured-grid">
+
+      <div class="featured-card">Toyota</div>
+      <div class="featured-card">BMW</div>
+      <div class="featured-card">Honda</div>
+      <div class="featured-card">Nissan</div>
+      <div class="featured-card">Hyundai</div>
+      <div class="featured-card">Ford</div>
+
+    </div>
+
+  </section>
+
+ 
+  <!-- SEARCH AREA -->
+ 
+
+  <section class="search-section" id="search-area">
+
+    <div class="search-header">
+
+      <h2>
+        Search Remote Key Products
+      </h2>
+
+      <p>
+        Search for remote keys, smart keys,
+        transponder keys and vehicle access systems.
+      </p>
+
+    </div>
+
+    <div class="search-box">
+
+      <input
+        type="text"
+        id="carSearch"
+        placeholder="Search Toyota smart key, BMW remote key..."
+      >
+
+      <button onclick="searchRemoteKeys()">
+
+        <i data-lucide="search"></i>
+
+        Search
+
+      </button>
+
+    </div>
+
+  </section>
+
+ 
+  <!-- LOADING -->
+ 
+
+  <div class="loading-box" id="loadingBox">
+
+    Fetching remote key products...
+
+  </div>
+
+ 
+  <!-- API SHOWROOM -->
+ 
+
+  <section class="api-showroom" id="api-showroom">
+
+    <div class="showroom-header">
+
+      <h2>
+        Live Remote Key Products
+      </h2>
+
+      <p>
+        Dynamically generated automotive key products
+        powered by the Electron Services API integration.
+      </p>
+
+    </div>
+
+    <div class="remote-grid" id="remoteGrid">
+
+    </div>
+
+  </section>
+
+ 
+  <!-- FOOTER -->
+ 
+
+  <footer>
+
+    <div class="footer-wrapper">
+
+      <div class="footer-box">
+
+        <h3>Electron Services</h3>
+
+        <p>
+          Your trusted automotive intelligence partner.
+        </p>
+
+      </div>
+
+      <div class="footer-box">
+
+        <h3>Contact</h3>
+
+        <p>08148890098</p>
+
+        <p>Electronservericesng@gmail.com</p>
+
+      </div>
+
+      <div class="footer-box">
+
+        <h3>Navigation</h3>
+
+        <a href="home.html">Home</a>
+        <a href="#featured">Featured</a>
+        <a href="#api-showroom">Showroom</a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+ 
+  <!-- FLOATING WHATSAPP -->
+ 
+
+  <a
+    href="https://wa.me/2348148890098"
+    class="floating-whatsapp"
+  >
+
+    <i data-lucide="message-circle"></i>
+
+  </a>
+
+  <!-- JAVASCRIPT -->
+
+  <script src="showroom.js"></script>
+
+</body>
+</html>
